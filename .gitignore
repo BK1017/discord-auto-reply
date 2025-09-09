@@ -1,0 +1,9 @@
+# 不要上傳環境變數
+.env
+
+# Python 常見暫存檔
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
